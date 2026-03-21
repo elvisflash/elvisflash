@@ -29,6 +29,9 @@ Professional Data Analyst and Freelance BI Developer focused on turning complex 
 **Spreadsheet Automation (VBA / AppsScript)**
 ![Progress](https://geps.dev/progress/90?dangerColor=217346&warningColor=217346&successColor=217346)
 
+**IT Support/Specialist**
+![Progress](https://geps.dev/progress/90?dangerColor=217346&warningColor=217346&successColor=217346)
+
 **Graphic Design & Branding**
 ![Progress](https://geps.dev/progress/80?dangerColor=217346&warningColor=31A8FF&successColor=31A8FF)
 

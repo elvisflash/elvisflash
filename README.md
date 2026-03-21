@@ -48,6 +48,5 @@ Professional Data Analyst and Freelance BI Developer focused on turning complex 
 * **Role:** Freelance Data Analyst & BI Specialist || IT specialist and Online services || Online Tutor.
 * **Location:** Nairobi, Kenya (Open to global remote work)
 * **Goal:** Helping businesses make sense of their data through automation and design.<!--
-**elvisflash/elvisflash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 ---

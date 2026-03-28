@@ -41,6 +41,7 @@ Professional Data Analyst and Freelance BI Developer focused on turning complex 
 * **Logistics & Finance Dashboards:** End-to-end reporting suites for tracking inventory and loan management.
 * **Database Architecture:** Custom MS Access and SQL systems for subscription processing and automated invoicing (Azani Management system).
 * **Brand Identity:** 3D logos and custom UI themes for business applications.
+* **Management Sytsem:** AZANI Management system.
 
 ---
 
